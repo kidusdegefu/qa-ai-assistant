@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 1,
+  "id": "ai-qa-assistant",
+  "name": "AI QA Assistant",
+  "version": "1.1.6",
+  "publisher": "KidusDegefu",
+
+  "targets": [
+    {
+      "id": "Microsoft.VisualStudio.Services"
+    }
+  ],
+
+  "categories": [
+    "Azure Boards"
+  ],
+
+  "files": [
+    {
+      "path": ".",
+      "addressable": true
+    }
+  ],
+
+  "contributions": [
+    {
+      "id": "qa-ai-panel",
+      "type": "ms.vss-work-web.work-item-form-group",
+      "targets": [
+        "ms.vss-work-web.work-item-form"
+      ],
+      "properties": {
+        "name": "QA AI Assistant",
+        "uri": "index.html"
+      }
+    }
+  ]
+}
